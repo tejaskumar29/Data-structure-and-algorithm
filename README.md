@@ -114,6 +114,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0704-binary-search](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0981-time-based-key-value-store) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -149,6 +150,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0424-longest-repeating-character-replacement](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0567-permutation-in-string) |
+| [0981-time-based-key-value-store](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0981-time-based-key-value-store) |
 ## Backtracking
 |  |
 | ------- |
@@ -187,6 +189,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0904-fruit-into-baskets) |
+| [0981-time-based-key-value-store](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0981-time-based-key-value-store) |
 | [1748-sum-of-unique-elements](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/1748-sum-of-unique-elements) |
 | [3731-find-missing-elements](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -426,4 +429,8 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0084-largest-rectangle-in-histogram) |
+## Design
+|  |
+| ------- |
+| [0981-time-based-key-value-store](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0981-time-based-key-value-store) |
 <!---LeetCode Topics End-->
