@@ -304,6 +304,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0326-power-of-three) |
@@ -436,4 +437,8 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0981-time-based-key-value-store](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0981-time-based-key-value-store) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
