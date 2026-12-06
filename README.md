@@ -84,6 +84,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0075-sort-colors](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0283-move-zeroes) |
@@ -179,6 +180,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0049-group-anagrams](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0219-contains-duplicate-ii) |
@@ -441,4 +443,9 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
+| [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
