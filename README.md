@@ -85,6 +85,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0088-merge-sorted-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0283-move-zeroes) |
@@ -224,6 +225,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0042-trapping-rain-water](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0084-largest-rectangle-in-histogram) |
+| [0143-reorder-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0143-reorder-list) |
 | [0739-daily-temperatures](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0853-car-fleet) |
 ## Math
@@ -308,6 +310,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0143-reorder-list) |
 | [0231-power-of-two](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0342-power-of-four) |
@@ -444,6 +447,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
