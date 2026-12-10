@@ -233,6 +233,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0048-rotate-image) |
@@ -310,6 +311,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0143-reorder-list) |
@@ -447,6 +449,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0138-copy-list-with-random-pointer](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0138-copy-list-with-random-pointer) |
