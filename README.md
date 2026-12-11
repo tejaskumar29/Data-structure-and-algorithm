@@ -459,4 +459,9 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
