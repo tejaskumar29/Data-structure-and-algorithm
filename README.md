@@ -165,6 +165,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0079-word-search](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0079-word-search) |
+| [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 ## Matrix
@@ -484,6 +485,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Tree
 |  |
 | ------- |
+| [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
@@ -493,6 +495,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Binary Tree
 |  |
 | ------- |
+| [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
