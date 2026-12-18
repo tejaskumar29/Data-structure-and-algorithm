@@ -165,6 +165,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0079-word-search](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0079-word-search) |
+| [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
@@ -485,16 +486,19 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
