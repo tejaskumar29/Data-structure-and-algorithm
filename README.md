@@ -167,6 +167,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0079-word-search](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0572-subtree-of-another-tree) |
@@ -491,6 +492,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0572-subtree-of-another-tree) |
@@ -499,6 +501,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | ------- |
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0102-binary-tree-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
@@ -506,6 +509,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0572-subtree-of-another-tree) |
