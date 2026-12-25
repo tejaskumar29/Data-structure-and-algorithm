@@ -165,6 +165,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0079-word-search](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0079-word-search) |
+| [0098-validate-binary-search-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0199-binary-tree-right-side-view) |
@@ -490,6 +491,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
@@ -509,6 +511,7 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0110-balanced-binary-tree) |
@@ -525,4 +528,8 @@ Consistent LeetCode practice in Python — solving problems across Arrays, Two P
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0572-subtree-of-another-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/tejaskumar29/Data-structure-and-algorithm/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
